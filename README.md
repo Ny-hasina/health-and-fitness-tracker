@@ -2,7 +2,6 @@
 
 <p align="center">
   <img src="screenshots/home.png" width="200"/>
-  <img src="screenshots/workout.png" width="200"/>
   <img src="screenshots/exercises.png" width="200"/>
   <img src="screenshots/progress.png" width="200"/>
 </p>
@@ -31,6 +30,7 @@ visualiser sa progression et gérer son profil utilisateur.
 ## Architecture MVC
 
 Le projet suit strictement l'architecture **MVC (Model — View — Controller)** :
+
 lib/
 ├── models/                  # M — Modèles de données
 │   ├── user_model.dart
@@ -73,6 +73,7 @@ lib/
 │
 └── routes/
 └── app_routes.dart
+
 ### Rôle de chaque couche
 
 | Couche | Rôle | Exemple |
@@ -135,18 +136,6 @@ par la clé obtenue gratuitement sur
 ```bash
 flutter run
 ```
-
----
-
-## Captures d'écran
-
-| Login | Register | Home |
-|-------|----------|------|
-| ![Login](screenshots/login.png) | ![Register](screenshots/register.png) | ![Home](screenshots/home.png) |
-
-| Séances | Exercices | Progrès | Profil |
-|---------|-----------|---------|--------|
-| ![Workouts](screenshots/workout.png) | ![Exercises](screenshots/exercises.png) | ![Progress](screenshots/progress.png) | ![Profile](screenshots/profile.png) |
 
 ---
 
