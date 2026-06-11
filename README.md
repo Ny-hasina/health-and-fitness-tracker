@@ -1,11 +1,5 @@
 # FitLife — Application de Fitness & Santé
 
-<p align="center">
-  <img src="screenshots/home.png" width="200"/>
-  <img src="screenshots/exercises.png" width="200"/>
-  <img src="screenshots/progress.png" width="200"/>
-</p>
-
 ## Description
 
 FitLife est une application mobile de fitness et santé développée avec Flutter.
