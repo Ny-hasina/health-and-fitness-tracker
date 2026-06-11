@@ -12,7 +12,7 @@ class FitLifeApp extends StatelessWidget {
     return MaterialApp.router(                   
       title: AppStrings.appName,
       debugShowCheckedModeBanner: false,
-      themeMode: ThemeMode.dark,
+      themeMode: ThemeMode.light,
       theme: _buildLightTheme(),
       darkTheme: _buildDarkTheme(),
       routerConfig: AppRoutes.router,             
