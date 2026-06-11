@@ -175,7 +175,7 @@ CREATE TABLE weight_entries (
 
 ---
 
-## Auteure
+## Autrice
 
 | Nom | GitHub |
 |-----|--------|
