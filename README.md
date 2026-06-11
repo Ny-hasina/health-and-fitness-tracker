@@ -25,6 +25,7 @@ visualiser sa progression et gérer son profil utilisateur.
 
 Le projet suit strictement l'architecture **MVC (Model — View — Controller)** :
 
+```
 lib/
 ├── models/                  # M — Modèles de données
 │   ├── user_model.dart
@@ -66,7 +67,8 @@ lib/
 │   └── validators.dart
 │
 └── routes/
-└── app_routes.dart
+    └── app_routes.dart
+```
 
 ### Rôle de chaque couche
 
